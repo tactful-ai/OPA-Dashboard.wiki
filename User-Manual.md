@@ -11,11 +11,10 @@ This project aims to develop a centralized dashboard and a server that acts as a
 # Used Technologies
 
 The dashboard is mainly built using Vue3, specifically the **Options API**, Typescript, and Figma for the UI design.
-<div align="center">
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="Vue" style="height: 60px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript" style="height: 60px">
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma" style="height: 60px">
-</div>
+
+![Vue3](https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg)
+![TypeScript](https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg)
+![Figma](https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg)
 
 # Used Libraries
 
